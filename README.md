@@ -45,3 +45,13 @@ WRR provides weighted CPU allocation. Interleaved mode cuts response time for lo
 
 **Reports:** `report_EX1_en.{md,docx,pdf}` and `report_EX1_fa.{md,docx,pdf}`
 **Branch:** `Exercise-1-WRR` | **Preserves:** `WRR.py` and `exercise5_wrr.py` where applicable
+
+
+## Academic Reports (Exercise 1)
+
+- [Persian report — Markdown](report_EX1_fa.md)
+- [English report — Markdown](report_EX1_en.md)
+- Source implementation: [src/wrr_scheduler.py](src/wrr_scheduler.py)
+- Unit tests: [tests/test_wrr_scheduler.py](tests/test_wrr_scheduler.py)
+
+**Report status:** The independent Persian and English Markdown content drafts have been added. The required DOCX and PDF editions (each exceeding 40 pages) are not yet generated or page-count verified; they must not be treated as complete until those files are produced and checked.
