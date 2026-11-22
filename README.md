@@ -12,12 +12,8 @@ Discrete-time simulator, 4 scenarios (S1–S4), metrics: makespan, wait, respons
 ## Implementation
 Python `wrr_scheduler.py` with Classical and Interleaved WRR modes.
 
-## Custom Figures
-- docs/figures/wrr_flowchart.svg — scheduling logic
-- docs/figures/wrr_architecture_overview.svg — system architecture
-- docs/figures/wrr_gantt_variants.png — Gantt traces S1 & S3
-- docs/figures/wrr_performance_tradeoff.png — throughput vs latency
-- docs/figures/wrr_architecture_overview.png — component diagram
+## Figures
+Figure assets listed in earlier drafts are not currently verified at those paths in this branch. They will be added after being generated from reproducible simulator outputs.
 
 ## Usage Guide
 Run `python3 src/wrr_scheduler.py` to see scenario output.
@@ -31,12 +27,19 @@ S1 Baseline Interleaved: makespan=12, avg_wait=7.0, avg_resp=1.00, Jain=0.968
 python3 -m unittest tests/test_wrr_scheduler.py -v
 ```
 
+## Academic Reports
+
+Two independent content drafts are available:
+- [Persian report (Markdown)](report_EX1_fa.md)
+- [English report (Markdown)](report_EX1_en.md)
+
+**Deliverable status:** The Markdown drafts are committed. DOCX/PDF layout, figure assets in this branch, and verification that each language exceeds 40 pages are still pending. Do not treat the page-count requirement as completed until the exported PDFs are counted and checked.
+
 ## Directory Tree
 src/wrr_scheduler.py
 tests/test_wrr_scheduler.py
-docs/figures/*.svg, *.png
-report_EX1_en.{md,docx,pdf}
-report_EX1_fa.{md,docx,pdf}
+report_EX1_en.md
+report_EX1_fa.md
 
 ## Conclusion
 WRR provides weighted CPU allocation. Interleaved mode cuts response time for low-weight processes.
